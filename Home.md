@@ -9,8 +9,8 @@ Welcome to the Large Language Models (LLM) Repository, a curated, regularly upda
 A compilation of seminal and cutting-edge research papers that shape the field of Large Language Models. This section includes:
 
 **Foundational Papers:** Groundbreaking papers that laid the framework for LLM research.
-Recent Advances: Latest research examining novel architectures, training techniques, and applications.
-Survey and Review Articles: Comprehensive surveys and reviews that aggregate findings and offer insightful analysis on various aspects of LLMs.
+**Recent Advances:** Latest research examining novel architectures, training techniques, and applications.
+**Survey and Review Articles:** Comprehensive surveys and reviews that aggregate findings and offer insightful analysis on various aspects of LLMs.
 
 ### 2. Theses
 
@@ -40,7 +40,7 @@ Access to state-of-the-art open-source Large Language Models, allowing you to le
 
 **Model Repositories:** Links to GitHub repositories and model zoos hosting popular LLMs such as GPT, BERT, T5, and their variants.
 **Pre-trained Models:** Ready-to-use models available through platforms like the Hugging Face Model Hub, including detailed usage instructions and licensing information.
-Customized Implementations: Specialized versions and fine-tuned models tailored for specific tasks or domains.
+**Customized Implementations:** Specialized versions and fine-tuned models tailored for specific tasks or domains.
 
 ### 7. Benchmarks
 
